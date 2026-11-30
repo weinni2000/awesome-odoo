@@ -219,6 +219,8 @@ distributed under [CC BY 4.0](LICENSE).
 - [Coding Dodo](https://codingdodo.com/) - Tutorials with a heavy focus on
   JavaScript and OWL.
 - [Holden Rehg Blog](https://holdenrehg.com/blog) - Posts in English.
+- [Agents Finance](https://agentsfinance.io/erps/odoo/) - Guide to AI agents in
+  accounting: built-in vs open-source MCP server, read-only setups and cases.
 
 ## YouTube Channels
 
