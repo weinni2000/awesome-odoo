@@ -108,6 +108,8 @@ distributed under [CC BY 4.0](LICENSE).
   creating customized Odoo environments easy.
 - [odoo-tools](https://github.com/llacroix/odoo-tools) - Generic library that
   simplifies managing Odoo environments.
+- [Forgia](https://forgiash.com/en/) - Self-hosted platform for production,
+  staging and development instances, built from a GitHub repository.
 
 ### Search Engines
 
